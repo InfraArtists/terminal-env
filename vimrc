@@ -462,3 +462,15 @@ endfun
 call SetupCommandAlias("W","w")
 call SetupCommandAlias("Wa","wa")
 
+
+" Search files and populate quickfix using ripgrep
+set grepprg=rg\ --vimgrep\ --smart-case
+set grepformat=%f:%l:%c:%m
+
+" Fuzzy find files and search project contents
+nnoremap <silent> <Leader>f :Files<CR>
+nnoremap <Leader>s :Rg<Space>
+
+" Search with Vim's native grep and open quickfix results
+nnoremap <Leader>g :grep!<Space>
+nnoremap <silent> <Leader>q :copen<CR>

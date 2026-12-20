@@ -48,6 +48,10 @@ Just clone the repo and run the following command:
 
 - Hide and unhide file menu: `ctrl + n`
 
+- Fuzzy-find files (filename): `\f`
+- Search project contents: `\s`
+- Run native grep: `\g`
+- Open quickfix window: `\q`
 
 ### For check resently changes in the file system:
 
